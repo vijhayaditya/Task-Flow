@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TaskFlow - Digital Organizer</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f0f5ff;
+            color: #1d315e;
+        }
+
+        /* Header */
+        header {
+            background-color: #1e376c;
+            color: white;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 30px;
+        }
+
+        header p {
+            margin: 5px 0 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 12px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #8eb8ff;
+        }
+
+        /* Welcome Section */
+        .welcome {
+            background-color: white;
+            max-width: 900px;
+            margin: 50px auto 30px;
+            padding: 40px;
+            text-align: center;
+            border-radius: 15px;
+            box-shadow: 0 3px 12px #d0dcf2;
+        }
+
+        .welcome h2 {
+            font-size: 30px;
+        }
+
+        .welcome p {
+            font-size: 18px;
+        }
+
+        button {
+            background-color: #2869df;
+            color: white;
+            border: none;
+            padding: 13px 28px;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #174ba9;
+        }
+
+        /* Dashboard */
+        .dashboard {
+            text-align: center;
+            padding: 20px;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            margin-top: 25px;
+        }
+
+        .card {
+            background-color: white;
+            width: 220px;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 3px 12px #d0dcf2;
+        }
+
+        .card h3 {
+            color: #1e376c;
+        }
+
+        .card p {
+            color: #465777;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #1e376c;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div>
+            <h1>✓ TaskFlow</h1>
+            <p>Plan • Organize • Achieve</p>
+        </div>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#tasks">My Tasks</a>
+            <a href="#files">My Files</a>
+            <a href="#todo">To-Do List</a>
+        </nav>
+    </header>
+
+    <!-- Welcome Section -->
+    <section class="welcome">
+
+        <h2>Welcome to TaskFlow!</h2>
+
+        <p>
+            Keep your tasks, files and daily activities
+            organized in one place.
+        </p>
+
+        <button onclick="alert('Welcome to TaskFlow!')">
+            Get Started →
+        </button>
+
+    </section>
+
+    <!-- Dashboard -->
+    <section class="dashboard">
+
+        <h2>My Dashboard</h2>
+
+        <div class="cards">
+
+            <div class="card" id="tasks">
+                <h3>✓ My Tasks</h3>
+                <p>Manage your daily tasks.</p>
+            </div>
+
+            <div class="card" id="files">
+                <h3>📁 My Files</h3>
+                <p>Organize important files.</p>
+            </div>
+
+            <div class="card" id="todo">
+                <h3>📅 To-Do List</h3>
+                <p>Track your daily activities.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>TaskFlow | Stay Organized, Stay Productive.</p>
+    </footer>
+
+</body>
+</html>
